@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A 3D, scroll-driven portfolio: product design case studies, products I built with AI coding tools, and my paintings and charcoal sketches." />
+    <meta name="theme-color" content="#161513" />
+    <title>Shreyas Phansekar · Product Designer · The Guided Gallery</title>
+    <script>
+      // Case-study pages: apply the saved light/dark theme before the first paint, so it never flashes.
+      (function () {
+        if (location.pathname.indexOf("/work/") !== 0) return;
+        var theme = "light";
+        try {
+          theme = localStorage.getItem("gg-theme") === "dark" ? "dark" : "light";
+        } catch (e) {}
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-C-RfczUf.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-CTi7pTFj.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-vUtsz6h0.css">
+    <link rel="canonical" href="https://sphansekar3.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The Guided Gallery" />
+    <meta property="og:url" content="https://sphansekar3.github.io/" />
+    <meta property="og:title" content="Shreyas Phansekar · Product Designer · The Guided Gallery" />
+    <meta property="og:description" content="A 3D, scroll-driven portfolio: product design case studies, products I built with AI coding tools, and my paintings and charcoal sketches." />
+    <meta property="og:image" content="https://sphansekar3.github.io/assets/share/portfolio.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+    <meta property="og:image:alt" content="A gallery wall with the heading UX &amp; Product Design beside a framed Proptifi poster" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shreyas Phansekar · Product Designer · The Guided Gallery" />
+    <meta name="twitter:description" content="A 3D, scroll-driven portfolio: product design case studies, products I built with AI coding tools, and my paintings and charcoal sketches." />
+    <meta name="twitter:image" content="https://sphansekar3.github.io/assets/share/portfolio.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
